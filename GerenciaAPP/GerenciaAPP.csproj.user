@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAplicarDesconto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmCadCategorias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmCadClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmCadFornecedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmCadProdutos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarCategorias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarCategoriasInativas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarClientesInativos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarFornecedores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarFornecedoresInativos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarFornecedorProdutos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarPrecoProduto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarProdutos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmConsultarProdutosInativos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmPainelVendas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
